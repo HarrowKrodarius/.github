@@ -1,0 +1,164 @@
+name: Crash and Performance Report
+description: Report crashes, freezes, memory usage or performance problems.
+title: "[Performance]: "
+labels: ["performance", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for crashes, freezes, slowdowns and
+        excessive resource consumption.
+
+        Logs and measurable observations are particularly useful.
+
+        Remove personal information, credentials and sensitive
+        filesystem paths from attachments before submitting.
+
+  - type: input
+    id: project-version
+    attributes:
+      label: Project version
+      description: Release version, branch or commit.
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Operating system and application version
+      placeholder: "Example: Windows 11, RimWorld 1.7"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Performance issue category
+      options:
+        - Startup crash
+        - Runtime crash
+        - Application freeze
+        - Slow startup or loading
+        - Low frame rate
+        - Low simulation speed or TPS
+        - Excessive CPU usage
+        - Excessive GPU usage
+        - Excessive memory usage
+        - Increasing memory usage over time
+        - Slow development tooling
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: cpu
+    attributes:
+      label: Processor
+      placeholder: "Example: AMD Ryzen 7 7800X3D"
+
+  - type: input
+    id: gpu
+    attributes:
+      label: Graphics card
+      placeholder: "Example: NVIDIA RTX 4070"
+
+  - type: input
+    id: memory
+    attributes:
+      label: Installed system memory
+      placeholder: "Example: 32 GB RAM"
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Issue description
+      description: Describe the crash, slowdown or resource usage.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Include relevant startup, workload or gameplay conditions.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: Reproduction frequency
+      options:
+        - Always
+        - Frequently
+        - Occasionally
+        - After extended use
+        - Only once
+        - Unknown
+    validations:
+      required: true
+
+  - type: dropdown
+    id: minimal-profile
+    attributes:
+      label: Minimal environment reproduction
+      description: Does the issue occur without unrelated mods or extensions?
+      options:
+        - "Yes"
+        - "No"
+        - Not tested
+        - Not applicable
+    validations:
+      required: true
+
+  - type: textarea
+    id: measurements
+    attributes:
+      label: Performance measurements
+      description: Include FPS, TPS, loading times, memory usage or profiler results.
+
+  - type: textarea
+    id: workload
+    attributes:
+      label: Workload or gameplay conditions
+      description: |
+        Include relevant colony size, map size, active pawns,
+        development workload or other conditions.
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies and installed mods
+      description: Include relevant versions and load order.
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs and crash reports
+      description: |
+        Attach relevant logs, stack traces or crash reports.
+        For RimWorld, include Player.log and ModsConfig.xml
+        where available. Explain if logs cannot be provided.
+    validations:
+      required: true
+
+  - type: textarea
+    id: workarounds
+    attributes:
+      label: Workarounds and troubleshooting
+      description: Describe any attempted fixes or configuration changes.
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional information
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have searched for existing reports of this issue.
+          required: true
+        - label: I have provided available diagnostic information.
+          required: true

@@ -1,0 +1,144 @@
+name: Gameplay and Balance Feedback
+description: Suggest gameplay improvements or balance adjustments.
+title: "[Balance]: "
+labels: ["balance", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for gameplay feedback and balance suggestions.
+
+        Consider the intended role of the affected content,
+        progression requirements and existing gameplay systems.
+
+        Balance suggestions do not guarantee implementation.
+
+        Use the Bug Report form for broken functionality.
+
+  - type: input
+    id: rimworld-version
+    attributes:
+      label: RimWorld version
+      placeholder: "Example: 1.7.9833"
+    validations:
+      required: true
+
+  - type: input
+    id: module-version
+    attributes:
+      label: Affected module and version
+      description: Include the module name, release, branch or commit.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Feedback category
+      options:
+        - Weapon balance
+        - Armor and equipment balance
+        - Research and progression
+        - Crafting and production
+        - Resources and economy
+        - Factions and raids
+        - Pawn statistics and abilities
+        - Genetics and implants
+        - Buildings and defenses
+        - Vehicles
+        - Gameplay mechanics
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: affected-content
+    attributes:
+      label: Affected content
+      description: Include item names, research projects or definition names.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: combat-extended
+    attributes:
+      label: Combat Extended status
+      options:
+        - Enabled
+        - Disabled
+        - Not installed
+        - Unknown
+    validations:
+      required: true
+
+  - type: dropdown
+    id: progression
+    attributes:
+      label: Relevant progression stage
+      options:
+        - Early game
+        - Mid game
+        - Late game
+        - Endgame
+        - Multiple progression stages
+        - Not applicable
+        - Unknown
+
+  - type: textarea
+    id: current-behavior
+    attributes:
+      label: Current gameplay behavior
+      description: Describe the existing mechanic, statistics or balance.
+    validations:
+      required: true
+
+  - type: textarea
+    id: concern
+    attributes:
+      label: Gameplay or balance concern
+      description: Explain why the current implementation should change.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed-change
+    attributes:
+      label: Proposed adjustment
+      description: Suggested values, mechanics or progression requirements.
+    validations:
+      required: true
+
+  - type: textarea
+    id: justification
+    attributes:
+      label: Reasoning and expected impact
+      description: Explain the expected benefits and potential drawbacks.
+    validations:
+      required: true
+
+  - type: textarea
+    id: comparisons
+    attributes:
+      label: Comparisons and supporting evidence
+      description: Comparable equipment, statistics, screenshots or gameplay examples.
+
+  - type: textarea
+    id: compatibility
+    attributes:
+      label: Compatibility considerations
+      description: Include relevant dependencies and other installed mods.
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional information
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have searched for existing balance suggestions.
+          required: true
+        - label: I have considered the intended role and progression of the affected content.
+          required: true

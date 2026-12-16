@@ -1,0 +1,103 @@
+name: Bug Report
+description: Report broken functionality or unexpected behavior.
+title: "[Bug]: "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting an issue.
+
+        Please search existing issues before submitting.
+        Remove personal information and credentials from logs.
+
+  - type: input
+    id: version
+    attributes:
+      label: Project version
+      description: Release version, branch or commit.
+      placeholder: "Example: staging, commit a56ff4f"
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system, application or game version.
+      placeholder: "Example: Windows 11, RimWorld 1.7"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug description
+      description: Describe the problem and affected functionality.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Start the application or game.
+        2. Perform the affected action.
+        3. Observe the problem.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: Reproduction frequency
+      options:
+        - Always
+        - Frequently
+        - Occasionally
+        - Only once
+        - Unknown
+    validations:
+      required: true
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies and installed mods
+      description: Include relevant versions and load order.
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs and screenshots
+      description: Attach relevant logs, screenshots or error messages.
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional information
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have searched for existing reports of this issue.
+          required: true
+        - label: I have provided the available reproduction information.
+          required: true

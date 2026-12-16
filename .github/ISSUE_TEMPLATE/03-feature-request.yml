@@ -1,0 +1,85 @@
+name: Feature Request
+description: Suggest new functionality, improvements or content.
+title: "[Feature]: "
+labels: ["enhancement", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Suggestions are welcome.
+
+        Please review existing requests and the project roadmap.
+        Submission does not guarantee implementation.
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Feature category
+      options:
+        - New functionality
+        - Existing functionality improvement
+        - User interface
+        - Quality of life
+        - Content addition
+        - Developer tooling
+        - Accessibility
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or motivation
+      description: What problem would this feature solve?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed feature
+      description: Describe how the proposed feature should work.
+    validations:
+      required: true
+
+  - type: textarea
+    id: benefit
+    attributes:
+      label: Expected benefits
+      description: Explain who would benefit and why.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+
+  - type: textarea
+    id: implementation
+    attributes:
+      label: Possible implementation
+      description: Technical suggestions are welcome but not required.
+
+  - type: textarea
+    id: compatibility
+    attributes:
+      label: Compatibility considerations
+      description: Dependencies, existing content or migration concerns.
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional information
+      description: Include examples, references or screenshots.
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have searched for similar feature requests.
+          required: true
+        - label: I understand that implementation is not guaranteed.
+          required: true

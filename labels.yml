@@ -1,0 +1,31 @@
+- name: bug
+  color: "D73A4A"
+  description: Broken functionality or unexpected behavior.
+
+- name: compatibility
+  color: "7057FF"
+  description: Compatibility with external mods or dependencies.
+
+- name: enhancement
+  color: "A2EEEF"
+  description: New functionality or improvements.
+
+- name: rendering
+  color: "1D76DB"
+  description: Textures, shaders, apparel and visual rendering.
+
+- name: balance
+  color: "FBCA04"
+  description: Gameplay balance and progression feedback.
+
+- name: documentation
+  color: "0075CA"
+  description: Documentation, localization and terminology.
+
+- name: performance
+  color: "E99695"
+  description: Crashes, freezes and performance problems.
+
+- name: needs-triage
+  color: "EDEDED"
+  description: Awaiting initial maintainer review.

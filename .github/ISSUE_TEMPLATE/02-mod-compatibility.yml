@@ -1,0 +1,149 @@
+name: Mod Compatibility Report
+description: Report compatibility problems between RimWorld mods.
+title: "[Compatibility]: "
+labels: ["compatibility", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form when an issue occurs with another mod enabled.
+
+        Compatibility with every third-party mod is not guaranteed.
+        Please provide a minimal reproduction where possible.
+        Remove personal information from logs and attachments.
+
+  - type: input
+    id: rimworld-version
+    attributes:
+      label: RimWorld version
+      placeholder: "Example: 1.7.9833"
+    validations:
+      required: true
+
+  - type: input
+    id: module-version
+    attributes:
+      label: Affected module and version
+      description: Include the module name, release, branch or commit.
+    validations:
+      required: true
+
+  - type: input
+    id: framework-version
+    attributes:
+      label: GrimWorld Framework version
+      description: Enter the version or commit, if applicable.
+
+  - type: input
+    id: core-version
+    attributes:
+      label: Core Imperialis version
+      description: Enter the version or commit, if applicable.
+
+  - type: checkboxes
+    id: expansions
+    attributes:
+      label: Active RimWorld expansions
+      options:
+        - label: Royalty
+        - label: Ideology
+        - label: Biotech
+        - label: Anomaly
+        - label: Odyssey
+
+  - type: textarea
+    id: conflicting-mods
+    attributes:
+      label: Suspected conflicting mods
+      description: Include names, versions, package IDs or links.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: combat-extended
+    attributes:
+      label: Combat Extended status
+      options:
+        - Enabled
+        - Disabled
+        - Not installed
+        - Unknown
+    validations:
+      required: true
+
+  - type: dropdown
+    id: vehicle-framework
+    attributes:
+      label: Vehicle Framework status
+      options:
+        - Enabled
+        - Disabled
+        - Not installed
+        - Unknown
+    validations:
+      required: true
+
+  - type: dropdown
+    id: minimal-profile
+    attributes:
+      label: Minimal mod profile reproduction
+      description: Does the issue occur with only required dependencies?
+      options:
+        - "Yes"
+        - "No"
+        - Not tested
+    validations:
+      required: true
+
+  - type: textarea
+    id: load-order
+    attributes:
+      label: Mod list and load order
+      description: Attach ModsConfig.xml or provide a complete mod list.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Runtime logs
+      description: Attach Player.log or relevant HugsLib logs if available.
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional information
+      description: Screenshots, workarounds or compatibility patch details.
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have searched for existing compatibility reports.
+          required: true
+        - label: I have provided my available mod versions and load order.
+          required: true
+        - label: I understand that third-party compatibility may require changes in another project.
+          required: true

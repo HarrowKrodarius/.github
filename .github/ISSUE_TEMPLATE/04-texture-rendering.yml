@@ -1,0 +1,170 @@
+name: Texture and Rendering Report
+description: Report missing textures, apparel masks or rendering defects.
+title: "[Rendering]: "
+labels: ["rendering", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for visual issues in RimWorld.
+
+        Screenshots are especially useful for diagnosing
+        texture, shader, apparel and painting problems.
+
+  - type: input
+    id: rimworld-version
+    attributes:
+      label: RimWorld version
+      placeholder: "Example: 1.7.9833"
+    validations:
+      required: true
+
+  - type: input
+    id: module-version
+    attributes:
+      label: Affected module and version
+      description: Include the module name, release, branch or commit.
+    validations:
+      required: true
+
+  - type: input
+    id: framework-version
+    attributes:
+      label: GrimWorld Framework version
+      description: Enter the version or commit, if applicable.
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Rendering issue category
+      options:
+        - Missing texture
+        - Incorrect texture
+        - Apparel layering
+        - Apparel mask or color issue
+        - ItemPainter or ColorPicker
+        - Chapter palette or pattern
+        - Shield rendering
+        - Weapon rendering
+        - Building or vehicle rendering
+        - Shader or transparency issue
+        - Other visual defect
+    validations:
+      required: true
+
+  - type: textarea
+    id: affected-content
+    attributes:
+      label: Affected content
+      description: Include item names, definition names or texture paths.
+    validations:
+      required: true
+
+  - type: input
+    id: pawn-type
+    attributes:
+      label: Pawn race and body type
+      placeholder: "Example: Human, Hulk, Astartes"
+
+  - type: checkboxes
+    id: rotations
+    attributes:
+      label: Affected viewing directions
+      options:
+        - label: North
+        - label: East
+        - label: South
+        - label: West
+        - label: All directions
+
+  - type: dropdown
+    id: draft-state
+    attributes:
+      label: Affected draft state
+      options:
+        - Drafted
+        - Undrafted
+        - Both
+        - Not applicable
+        - Unknown
+
+  - type: dropdown
+    id: painter-status
+    attributes:
+      label: ItemPainter status
+      options:
+        - Issue occurs before painting
+        - Issue occurs after painting
+        - Issue occurs in the painter preview
+        - Issue occurs in preview and gameplay
+        - Not applicable
+        - Unknown
+
+  - type: input
+    id: palette
+    attributes:
+      label: Chapter palette and apparel pattern
+      description: Include the selected palette or custom colors.
+
+  - type: textarea
+    id: equipment
+    attributes:
+      label: Equipped apparel and weapons
+      description: Include relevant armor, helmets, backpacks, shoulders or shields.
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected appearance
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual appearance
+    validations:
+      required: true
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots and visual evidence
+      description: Attach screenshots or explain why they are unavailable.
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Rendering environment
+      description: Operating system, GPU and graphics settings, if relevant.
+
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other mods and load order
+      description: Include other rendering or apparel mods.
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Runtime logs and additional information
+      description: Attach relevant shader, texture or rendering errors.
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have searched for existing rendering reports.
+          required: true
+        - label: I have identified the affected visual content as accurately as possible.
+          required: true
