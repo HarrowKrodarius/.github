@@ -1,0 +1,8 @@
+# Keep automation and documentation portable across Windows and Linux.
+* text=auto
+*.yml text eol=lf
+*.yaml text eol=lf
+*.py text eol=lf
+*.sh text eol=lf
+*.md text eol=lf
+.gitattributes text eol=lf
