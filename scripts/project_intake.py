@@ -13,7 +13,7 @@ REPOS = (
     ".github", "GrimWorld-Framework", "Core-Imperialis", "Angels-of-Death",
     "Aspectus-Imperialis", "Hammer-of-the-Imperium", "Regiments-of-Renown",
     "Dead-Men", "Scattered-Sons", "Talons-of-the-Emperor", "Masters-of-Mankind",
-    "Undying-Legions", "RimWorld-RuntimeTestRunner",
+    "Undying-Legions", "Sabbat-s-Blight", "RimWorld-RuntimeTestRunner",
 )
 
 
