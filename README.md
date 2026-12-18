@@ -56,6 +56,8 @@ the available forms.
 | .github/ISSUE_TEMPLATE/config.yml | Issue chooser configuration |
 | labels.yml | Standard repository label definitions |
 | README.md | Central repository documentation |
+| CONTRIBUTING.md | Contributor guide for people joining GrimWorld Unofficial development |
+| docs/GrimWorld-Team-Workflow.md | Team Git workflow: branches, rebasing, pull requests, hotfixes and releases |
 
 ## Default Template Inheritance
 
@@ -127,6 +129,12 @@ from tests that have not been performed.
 
 Feature requests and balance suggestions do not guarantee
 implementation.
+
+## Contributing
+
+People who want to join development should start with
+[CONTRIBUTING.md](CONTRIBUTING.md). The full team rules are in
+[docs/GrimWorld-Team-Workflow.md](docs/GrimWorld-Team-Workflow.md).
 
 ## GrimWorld Collection
 
