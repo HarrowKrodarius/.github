@@ -26,7 +26,7 @@ Thank you for your interest in helping with GrimWorld Unofficial. This guide is 
 | Talons of the Emperor | [Talons-of-the-Emperor](https://github.com/HarrowKrodarius/Talons-of-the-Emperor) | Framework, Core |
 | Scattered Sons | [Scattered-Sons](https://github.com/HarrowKrodarius/Scattered-Sons) | Framework, Core |
 | Masters of Mankind | [Masters-of-Mankind](https://github.com/HarrowKrodarius/Masters-of-Mankind) | Framework, Core |
-| Undying Legions | [Undying-Legions](https://github.com/HarrowKrodarius/Undying-Legions) | Framework |
+| Legions Awakened (planned) | [Legions-Awakened](https://github.com/HarrowKrodarius/Legions-Awakened) | Framework, Genetics and Constructs, Core-Necrodermis |
 
 Framework and Core are used by everything else, and Hammer by Regiments of Renown and Dead Men. Changes there need extra care (see §8).
 
